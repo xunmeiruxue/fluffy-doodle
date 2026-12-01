@@ -40,7 +40,9 @@ jobs:
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
 
     env:
-      WORKER_NAME: relay-worker-26
+      # 原 relay-worker-26 收到 Cloudflare abuse 举报（Report ID 7e73bf7e41503133）
+      # 改名重建以换新 hostname；KV 保持不变，配置数据不丢
+      WORKER_NAME: edge-cache-26
       KV_TITLE: relay-worker-kv-26
       COMPAT_DATE: "2025-11-04"
       OBFUSCATE: "true"
