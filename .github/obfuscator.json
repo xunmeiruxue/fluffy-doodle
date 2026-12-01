@@ -1,21 +1,21 @@
 {
   "compact": true,
   "identifierNamesGenerator": "mangled-shuffled",
-  "renameGlobals": false,
+  "renameGlobals": true,
   "renameProperties": false,
   "transformObjectKeys": false,
   "stringArray": true,
   "stringArrayEncoding": [
     "base64"
   ],
-  "stringArrayThreshold": 0.75,
+  "stringArrayThreshold": 1,
   "stringArrayRotate": true,
   "stringArrayShuffle": true,
-  "stringArrayWrappersCount": 1,
-  "stringArrayWrappersType": "variable",
-  "stringArrayWrappersChainedCalls": false,
+  "stringArrayWrappersCount": 2,
+  "stringArrayWrappersType": "function",
+  "stringArrayWrappersChainedCalls": true,
   "splitStrings": true,
-  "splitStringsChunkLength": 10,
+  "splitStringsChunkLength": 5,
   "unicodeEscapeSequence": true,
   "controlFlowFlattening": false,
   "deadCodeInjection": false,
@@ -23,9 +23,9 @@
   "debugProtection": false,
   "disableConsoleOutput": false,
   "comments": false,
-  "numbersToExpressions": false,
+  "numbersToExpressions": true,
   "simplify": true,
   "target": "browser",
   "sourceMap": false,
-  "seed": 20261010
+  "seed": 0
 }
